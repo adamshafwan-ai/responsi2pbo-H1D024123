@@ -6,3 +6,39 @@ Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
 3. Apa perbedaan mendasar antara extends dan implements dalam konteks interface, jika dilihat secara konsep tanpa melihat contoh kode?
 4. Apa alasan diperkenalkannya default method dalam interface, dan bagaimana fitur ini memengaruhi keberlangsungan (compatibility) suatu sistem yang sudah berjalan?
 5. Bagaimana konsep multiple interface memperluas fleksibilitas desain tanpa menimbulkan masalah kompleksitas yang biasa muncul pada multiple inheritance?
+
+Jawaban
+
+Tujuan utama interface dalam pemrograman berorientasi objek adalah
+mendefinisikan kontrak perilaku yang harus dimiliki oleh class yang
+mengimplementasikannya. Interface membantu menyamakan struktur method
+tanpa menentukan cara kerjanya, sehingga setiap class wajib memenuhi
+aturan yang sama, tetapi tetap bebas menentukan implementasinya sesuai
+kebutuhan.
+
+Interface dapat memiliki banyak implementasi karena ia hanya berisi
+deklarasi perilaku, bukan detail cara kerjanya. Secara konseptual,
+kemampuan ini menunjukkan bahwa sebuah perilaku yang sama dapat
+diterapkan oleh berbagai jenis objek dengan cara yang berbeda. Hal ini
+membuat desain sistem lebih fleksibel, modular, dan mudah dikembangkan.
+
+Perbedaan mendasar antara extends dan implements adalah bahwa
+extends menggambarkan hubungan pewarisan hierarkis—sebuah class
+menurunkan sifat dan perilakunya kepada subclass. Sementara itu,
+implements menggambarkan komitmen bahwa suatu class akan memenuhi
+kontrak perilaku yang ditetapkan interface, tanpa terikat pada struktur
+inheritance tertentu.
+
+Default method diperkenalkan dalam interface untuk menjaga kompatibilitas
+sistem yang sudah berjalan. Dengan adanya default method, interface bisa
+ditambahkan method baru tanpa membuat class lama yang sudah
+mengimplementasikan interface tersebut mengalami error. Fitur ini
+memungkinkan evolusi interface tanpa merusak kode yang sudah ada.
+
+Konsep multiple interface memperluas fleksibilitas desain dengan
+mengizinkan sebuah class memiliki lebih dari satu kontrak perilaku.
+Berbeda dari multiple inheritance, multiple interface tidak membawa
+warisan atribut atau implementasi yang dapat menimbulkan konflik.
+Karena hanya mewariskan struktur method, kompleksitas yang biasanya
+muncul pada multiple inheritance dapat dihindari, tetapi fleksibilitas
+desain tetap maksimal.

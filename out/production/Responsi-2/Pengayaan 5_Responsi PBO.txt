@@ -1,0 +1,48 @@
+﻿SOAL PENGAYAAN (Refleksi Polimorfisme)
+Jawablah pertanyaan berikut:
+1. Apa yang dimaksud dengan polimorfisme dalam OOP? Jelaskan bagaimana metode override bekerja.
+2. Mengapa array bertipe DefaultMesin dapat menyimpan objek MesinMotor dan MesinTraktor?
+3. Apa perbedaan override dan overload?
+4. Apa keuntungan menggunakan polimorfisme dalam sistem inventaris seperti contoh di atas?
+5. Bagaimana cara kerja dynamic dispatch pada Java saat memanggil method override?
+
+Jawaban
+
+Polimorfisme dalam OOP adalah kemampuan suatu referensi untuk merujuk
+ke objek dari berbagai tipe turunan dan tetap dapat menjalankan method
+yang sesuai dengan tipe objek yang sebenarnya. Metode override bekerja
+dengan cara menyediakan implementasi baru pada subclass untuk suatu
+method yang sudah didefinisikan di superclass. Ketika dipanggil, Java
+akan mengeksekusi versi method milik subclass, bukan yang ada di
+superclass.
+
+Array bertipe DefaultMesin dapat menyimpan objek MesinMotor dan
+MesinTraktor karena keduanya adalah subclass dari DefaultMesin.
+Dalam pewarisan, referensi ke superclass dapat menampung objek dari
+tipe turunannya. Inilah salah satu inti polimorfisme, yaitu kemampuan
+menyimpan objek berbeda dalam satu tipe referensi yang lebih umum.
+
+Perbedaan antara override dan overload terletak pada tujuan dan
+mekanismenya. Overriding dilakukan di subclass untuk mengganti method
+yang ada di superclass dengan implementasi baru yang memiliki nama,
+parameter, dan tipe pengembalian yang sama. Overloading terjadi dalam
+class yang sama, yaitu ketika ada beberapa method dengan nama yang
+sama, tetapi parameternya berbeda. Overriding berhubungan dengan
+polimorfisme, sedangkan overloading berhubungan dengan fleksibilitas
+pemanggilan method.
+
+Keuntungan menggunakan polimorfisme dalam sistem inventaris adalah
+mempermudah pengelolaan berbagai tipe mesin atau barang tanpa perlu
+membuat kode yang terpisah untuk setiap jenis objek. Program dapat
+menyimpan berbagai objek ke dalam satu array dan memanggil method yang
+sama, tetapi setiap objek tetap menampilkan perilaku sesuai tipe
+masing-masing. Hal ini membuat kode lebih modular, mudah diperluas, dan
+lebih sederhana untuk dirawat.
+
+Dynamic dispatch pada Java bekerja saat runtime dengan menentukan method
+override mana yang harus dijalankan berdasarkan tipe objek sebenarnya,
+bukan berdasarkan tipe referensinya. Ketika method dipanggil melalui
+referensi superclass, Java akan memeriksa objek mana yang ditunjuk
+referensi tersebut, lalu mengeksekusi method versi subclass jika telah
+dioverride. Inilah mekanisme yang memungkinkan polimorfisme berjalan
+secara dinamis.

@@ -6,3 +6,37 @@ Setelah menyelesaikan kode, jawab pertanyaan berikut:
 3. Mengapa subclass wajib mengimplementasikan semua abstract method dari parent class?
 4. Mengapa abstract method tidak boleh memiliki isi implementasi di dalam abstract class?
 5. Bagaimana abstract class dapat mendukung konsep polimorfisme, dan mengapa objek yang direferensikan melalui tipe abstract class tetap dapat menjalankan perilaku berbeda pada masing-masing subclass?
+
+Jawaban
+
+Abstract class adalah kelas yang tidak dapat dibuat objeknya dan berfungsi
+sebagai kerangka dasar bagi subclass. Kita membutuhkan abstract class
+karena ia menyediakan struktur umum yang harus dimiliki semua subclass,
+serta memungkinkan kita mendefinisikan perilaku yang wajib diimplementasi
+oleh masing-masing kelas turunan sesuai kebutuhan.
+
+Perbedaan utama antara abstract class dan class biasa adalah bahwa
+abstract class dapat memiliki abstract method (method tanpa isi), sedangkan
+class biasa tidak boleh memiliki method kosong seperti itu. Abstract class
+juga tidak bisa langsung diinstansiasi, sementara class biasa dapat dibuat
+objeknya. Selain itu, abstract class sering dipakai sebagai blueprint,
+sedangkan class biasa digunakan sebagai implementasi penuh.
+
+Subclass wajib mengimplementasikan semua abstract method dari parent
+class karena abstract method hanya mendefinisikan “kontrak” tanpa
+implementasi. Dengan mengimplementasikannya, subclass memberikan perilaku
+konkret sesuai karakteristik masing-masing. Jika tidak diimplementasikan,
+subclass juga harus menjadi abstract class.
+
+Abstract method tidak boleh memiliki isi implementasi karena konsepnya
+sendiri adalah menyediakan struktur method yang harus diisi oleh subclass.
+Jika sebuah abstract method memiliki isi, maka ia tidak lagi abstrak.
+Karena itu Java melarang penulisan tubuh method pada abstract method di
+abstract class.
+
+Abstract class mendukung polimorfisme karena referensi yang bertipe
+abstract class dapat menunjuk objek berbeda dari subclass-subclassnya.
+Meskipun menggunakan tipe referensi yang sama, objek sebenarnya tetap
+menjalankan implementasi method milik subclass masing-masing. Hal ini
+dimungkinkan oleh mekanisme dynamic dispatch, di mana Java memilih
+implementasi method berdasarkan tipe objek yang sebenarnya saat runtime.

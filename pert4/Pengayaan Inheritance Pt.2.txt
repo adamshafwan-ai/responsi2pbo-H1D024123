@@ -9,3 +9,40 @@
 4. Bagaimana keyword super membantu membedakan atribut yang memiliki nama sama antara parent dan child?
 
 5. Mengapa pendekatan inheritance lebih efisien dibanding menyalin ulang seluruh atribut dan method ke dalam class Member?
+
+Jawaban
+
+Constructor di class Member wajib memanggil constructor Customer melalui
+super(...) karena Member adalah subclass dari Customer. Artinya, bagian
+data dan inisialisasi yang dimiliki Customer harus disiapkan terlebih
+dahulu sebelum Member menambahkan atribut atau logika tambahan. Tanpa
+pemanggilan super(...), atribut milik Customer tidak akan diinisialisasi
+dengan benar dan dapat menyebabkan error atau data tidak lengkap pada
+saat objek dibuat.
+
+Pemanggilan super.tampilkanInfo() saat overriding berguna untuk
+menjalankan kembali perilaku asli milik superclass sebelum atau sesudah
+menambahkan perilaku baru pada subclass. Dengan cara ini, informasi yang
+sudah ditampilkan oleh Customer tetap muncul, lalu subclass dapat
+menambahkan informasi tambahan yang sesuai kebutuhan, misalnya diskon,
+poin, atau status keanggotaan.
+
+Contoh kondisi pentingnya pemanggilan super.method() dapat ditemukan
+ketika superclass memiliki logika kritis yang tidak boleh dilewati.
+Misalnya, method superclass melakukan validasi data, mencatat log
+aktivitas, atau menginisialisasi proses penting. Jika subclass
+meng-override method itu tanpa memanggil super, maka logika penting
+tersebut dapat hilang dan mengganggu jalannya program.
+
+Keyword super juga membantu membedakan atribut yang memiliki nama sama
+antara parent dan child. Jika subclass mendefinisikan variabel dengan
+nama yang sama, maka akses ke variabel parent tidak bisa dilakukan
+langsung. Dengan menulis super.namaAtribut, kita memastikan bahwa yang
+diakses adalah variabel milik superclass, bukan milik subclass.
+
+Pendekatan inheritance jauh lebih efisien dibanding menyalin ulang semua
+atribut dan method ke dalam class Member, karena pewarisan menghindari
+duplikasi kode. Jika ada perubahan di superclass, seluruh subclass akan
+mengikuti perubahan tersebut tanpa perlu diperbarui satu per satu. Hal
+ini membuat kode lebih ringkas, mudah dikelola, lebih terstruktur, serta
+mengurangi risiko inkonsistensi dan bug akibat penyalinan manual.

@@ -8,3 +8,31 @@ Jelaskan konsep encapsulation dan bagaimana method dapat membantu melindungi dat
 Mengapa constructor tidak memiliki return type, bahkan tidak menggunakan kata kunci void?
 
 Jawaban
+
+Constructor overloading adalah konsep di mana sebuah kelas dapat memiliki
+lebih dari satu konstruktor dengan nama yang sama, tetapi dengan jumlah
+parameter atau tipe parameter yang berbeda. Dengan cara ini, sebuah objek
+dapat dibuat dengan berbagai cara sesuai kebutuhan program.
+
+Java membedakan konstruktor yang memiliki nama sama dengan melihat
+method signature, yaitu kombinasi jumlah parameter, jenis parameter,
+dan urutan parameternya. Karena itu, Java tetap tahu konstruktor mana
+yang harus dipanggil saat objek dibuat.
+
+Akses variabel secara langsung, seperti objek.variabel = nilai,
+membuat nilai dapat diubah tanpa aturan apa pun. Hal ini dapat
+menyebabkan data tidak valid. Menggunakan setter memberikan kontrol,
+karena di dalam setter kita bisa menambahkan validasi sebelum nilai
+diubah, sehingga lebih aman dan teratur.
+
+Encapsulation adalah konsep yang menyembunyikan data dalam sebuah class
+agar tidak dapat diakses langsung dari luar. Dengan menjadikan variabel
+sebagai private dan menyediakan method getter dan setter, class dapat
+mengatur bagaimana data dibaca dan diubah. Dengan cara ini, method
+membantu menjaga keamanan dan konsistensi data.
+
+Constructor tidak memiliki return type, termasuk tidak menggunakan
+keyword void, karena konstruktor bukanlah method yang mengembalikan
+nilai. Fungsinya adalah menginisialisasi objek saat dibuat, dan proses
+pembuatan objek sudah otomatis mengembalikan instance tersebut tanpa
+perlu mendefinisikan tipe pengembalian.

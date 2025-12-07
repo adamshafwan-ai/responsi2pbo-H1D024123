@@ -8,3 +8,34 @@ Setelah menyelesaikan kode, jawab pertanyaan berikut:
 5. Mengapa kita perlu menggunakan Inheritance? Apa keuntungan utamanya dibandingkan membuat dua class yang terpisah sama sekali (misal class Karyawan dan class Manajer dibuat terpisah tanpa hubungan)?
 
 Jawaban:
+
+Keyword extends pada deklarasi class Java berfungsi untuk menyatakan
+bahwa sebuah class adalah turunan dari class lain. Dengan menggunakan
+keyword ini, subclass dapat mewarisi variabel dan method dari superclass,
+sehingga kode dapat digunakan kembali tanpa harus menuliskan ulang fitur
+yang sama.
+
+Perbedaan antara Method Overloading dan Method Overriding terletak pada
+tujuan dan cara kerjanya. Overloading terjadi ketika sebuah class
+memiliki beberapa method dengan nama yang sama, tetapi parameter yang
+berbeda. Overriding terjadi saat subclass membuat ulang method milik
+superclass dengan nama, parameter, dan tipe pengembalian yang sama,
+namun dengan perilaku yang berbeda.
+
+Keyword super pada constructor subclass digunakan untuk memanggil
+constructor milik superclass. Hal ini penting untuk memastikan bahwa
+bagian-bagian yang dimiliki oleh superclass dapat diinisialisasi dengan
+benar sebelum subclass menambahkan perilaku atau data tambahan.
+
+Jika variabel pada class Karyawan diubah menjadi private, maka class
+Manajer tidak dapat mengakses variabel tersebut secara langsung. Akibat-
+nya akan muncul error karena akses langsung ke variabel tidak
+diperbolehkan. Solusinya adalah menyediakan getter dan setter, atau
+mengubah aksesnya menjadi protected agar subclass dapat mengaksesnya.
+
+Inheritance diperlukan agar kita dapat memanfaatkan kembali kode yang
+sudah ada dan mengurangi pengulangan. Dengan pewarisan, subclass dapat
+mewarisi sifat dan perilaku superclass, sehingga lebih efisien dibanding
+membuat dua class terpisah tanpa hubungan. Keuntungan utamanya adalah
+reduksi duplikasi kode, kemudahan pemeliharaan, serta struktur program
+yang lebih jelas dan mudah dikembangkan.

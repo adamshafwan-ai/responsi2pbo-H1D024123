@@ -7,3 +7,10 @@ Apa yang terjadi jika kita mencoba mengubah nilai suatu konstanta setelah objek 
 Bagaimana cara mendefinisikan konstanta dalam bahasa Java?
 
 Jawaban
+
+Dalam pemrograman berorientasi objek, fungsi (function) dan prosedur (procedure) memiliki perbedaan utama pada hasil yang dikembalikan. Sebuah fungsi merupakan method yang mengembalikan nilai tertentu setelah proses dijalankan,
+sedangkan prosedur adalah method dengan tipe pengembalian void yang hanya mengeksekusi perintah tanpa memberikan nilai kembali. Penggunaan konstanta (final variables) dalam suatu kelas sangat penting karena memastikan bahwa nilai tersebut tidak berubah selama program berjalan.
+Hal ini memberikan banyak keuntungan, seperti menjaga konsistensi data, mencegah terjadinya bug akibat perubahan nilai yang tidak disengaja, meningkatkan keamanan data, serta memungkinkan compiler melakukan optimasi karena nilai sudah diketahui dan bersifat tetap.
+Jika kita mencoba mengubah nilai suatu konstanta setelah objek dibuat, Java akan menghasilkan error pada saat kompilasi (compile-time error). Hal ini terjadi karena variabel yang diberi keyword final tidak boleh dimodifikasi setelah diberi nilai awal.
+Sebagai contoh, perintah seperti MAX_SPEED = 250; pada variabel final akan menimbulkan pesan kesalahan karena tidak diperbolehkan mengubah nilai konstanta. Dalam bahasa Java, konstanta didefinisikan menggunakan kata kunci final, dan biasanya juga ditambahkan static jika nilai tersebut
+bersifat umum dan tidak bergantung pada objek. Konstanta umumnya ditulis dalam huruf kapital (UPPER_CASE) untuk membedakannya dari variabel biasa, misalnya static final double PI = 3.14;.
